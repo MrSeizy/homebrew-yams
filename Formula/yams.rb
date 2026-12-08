@@ -1,8 +1,8 @@
 class Yams < Formula
   desc "Offline semantic memory search for coding-agent corpora"
   homepage "https://github.com/MrSeizy/yams"
-  url "https://github.com/MrSeizy/yams/releases/download/v0.4.0/yams-0.4.0-aarch64-apple-darwin.tar.gz"
-  sha256 "1beb46750fa25975fcb5b55e0f4672027b2f720427b0488265f3380a406d53cc"
+  url "https://github.com/MrSeizy/yams/releases/download/v0.5.0/yams-0.5.0-aarch64-apple-darwin.tar.gz"
+  sha256 "3773324b726a77041ea02e374b65191af28cbe6a12aeebb5a315eefab15ba5bf"
   license any_of: ["Apache-2.0", "MIT"]
 
   depends_on arch: :arm64
